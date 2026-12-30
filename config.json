@@ -58,6 +58,20 @@
           "type": "csv"
         }
       ]
+    },
+    {
+      "id": "building-rest-apis-fastapi",
+      "title": "Building REST APIs with FastAPI",
+      "description": "Learn to build REST APIs with FastAPI, including routes, validation, and HTTP status codes",
+      "path": "assignments/building-rest-apis-fastapi",
+      "dueDate": "2027-01-06",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
