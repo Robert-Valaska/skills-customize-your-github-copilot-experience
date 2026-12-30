@@ -72,6 +72,20 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "persistent-library-api",
+      "title": "Persistent Library API",
+      "description": "Build a SQLite-backed FastAPI service with persistent CRUD operations for books",
+      "path": "assignments/persistent-library-api",
+      "dueDate": "2027-01-06",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
